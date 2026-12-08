@@ -1,24 +1,24 @@
 class Zsp < Formula
   desc "Publish Android apps to Nostr relays for Zapstore"
   homepage "https://zapstore.dev"
-  version "2.1.0"
+  version "2.2.0"
   license "MIT"
 
   on_macos do
     depends_on arch: :arm64
 
-    url "https://github.com/zapstore/zsp/releases/download/v2.1.0/zsp-2.1.0-darwin-arm64.tar.gz"
-    sha256 "ec4542ea6f7edcb9eb1e0f92d9e8166b529ba20ed81d061ad678410b8d9d7834"
+    url "https://github.com/zapstore/zsp/releases/download/v2.2.0/zsp-2.2.0-darwin-arm64.tar.gz"
+    sha256 "d8dabfeeca6738ba2c080d9b31aed08b258fdb8f8192018f4dbda6478b63b0a2"
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/zapstore/zsp/releases/download/v2.1.0/zsp-2.1.0-linux-arm64.tar.gz"
-      sha256 "cd46e9150195f8148a4eda27f6dca9e5acdf6656926e22655f11998841b6061f"
+      url "https://github.com/zapstore/zsp/releases/download/v2.2.0/zsp-2.2.0-linux-arm64.tar.gz"
+      sha256 "406c3403ef4492ad2ffd57e17e24cfcd4cb82dce31484129e2762acb8674f064"
     end
     on_intel do
-      url "https://github.com/zapstore/zsp/releases/download/v2.1.0/zsp-2.1.0-linux-amd64.tar.gz"
-      sha256 "1cde872df05bbb29a325ec97b68701c89bad6d21404a825ef9d5634f0c1838e7"
+      url "https://github.com/zapstore/zsp/releases/download/v2.2.0/zsp-2.2.0-linux-amd64.tar.gz"
+      sha256 "0e0861ee2ec8f63dad759c625e8af29be81c622141809c65b7a1b8a66cc71102"
     end
   end
 
